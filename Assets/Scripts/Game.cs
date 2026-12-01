@@ -9,10 +9,6 @@ public class Game : MonoBehaviour
     {
         UI.HideLevelSelectScreen();
     }
-    public void Update()
-    {
-        
-    }
 
     public void OnStartButtonClicked()
     {
