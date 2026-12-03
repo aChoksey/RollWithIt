@@ -26,11 +26,11 @@ public class PlaceObject : MonoBehaviour
 
         if (Mouse.current.rightButton.wasPressedThisFrame)
         {
-            CycleThroughShapesArray();
+            CycleThroughShapes();
         }
     }
 
-    private void CycleThroughShapesArray()
+    private void CycleThroughShapes()
     {
         shapeIndex = (shapeIndex + 1) % GameParameters.numShapesAvailable;
         SwitchCurrentObject();
