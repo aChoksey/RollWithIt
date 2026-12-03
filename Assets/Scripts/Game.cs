@@ -41,7 +41,7 @@ public class Game : MonoBehaviour
 
     public void OnResetButtonClicked()
     {
-        //Reset level
+        
     }
     
     public void OnQuitButtonClicked()
