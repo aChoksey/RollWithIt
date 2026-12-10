@@ -3,14 +3,8 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
-  <component name="CMakeProjectFlavorService">
-    <option name="flavorId" value="CMakePlainProjectFlavor" />
-  </component>
-  <component name="CMakeSettings">
-    <configurations />
-  </component>
   <component name="ChangeListManager">
-    <list default="true" id="8a1ad8fd-737f-4d65-a878-2016fbd4d46a" name="Changes" comment="" />
+    <list default="true" id="438c1203-d97e-4eb8-8ee2-445f660781ca" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -22,59 +16,64 @@
   <component name="GitHubPullRequestSearchHistory"><![CDATA[{
   "lastFilter": {
     "state": "OPEN",
-    "assignee": "zdegroot"
+    "assignee": "broderick-testa"
   }
 }]]></component>
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
     "url": "https://github.com/aChoksey/RollWithIt.git",
-    "accountId": "9f24fb86-6e7c-415a-82f8-fd275423135d"
+    "accountId": "7f9d49da-7168-43fc-9cb7-383e84092d4a"
   }
 }]]></component>
-  <component name="McpProjectServerCommands">
-    <commands />
-    <urls />
-  </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0,
-  "fromUser": false
+  "associatedIndex": 6
 }]]></component>
-  <component name="ProjectId" id="3MLTgweGoKvDtqejjUJP5F0LcwE" />
+  <component name="ProjectId" id="3MLV6Usi22zLzL98VS7E8LR48L0" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "junie.onboarding.icon.badge.shown": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "to.speed.mode.migration.done": "true"
+    "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="8a1ad8fd-737f-4d65-a878-2016fbd4d46a" name="Changes" comment="" />
-      <created>1795128965826</created>
+      <changelist id="438c1203-d97e-4eb8-8ee2-445f660781ca" name="Changes" comment="" />
+      <created>1795129660599</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1795128965826</updated>
+      <updated>1795129660599</updated>
+      <workItem from="1795129661586" duration="768000" />
     </task>
+    <task id="LOCAL-00001" summary="New Version Change">
+      <option name="closed" value="true" />
+      <created>1795130426131</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1795130426131</updated>
+    </task>
+    <task id="LOCAL-00002" summary="New Version Changes">
+      <option name="closed" value="true" />
+      <created>1795130460004</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1795130460004</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -85,19 +84,11 @@
   <component name="UnityProjectDiscoverer">
     <option name="unityProjectFolder" value="true" />
   </component>
-  <component name="Vcs.Log.Tabs.Properties">
-    <option name="TAB_STATES">
-      <map>
-        <entry key="MAIN">
-          <value>
-            <State />
-          </value>
-        </entry>
-      </map>
-    </option>
-  </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+    <MESSAGE value="New Version Change" />
+    <MESSAGE value="New Version Changes" />
+    <option name="LAST_COMMIT_MESSAGE" value="New Version Changes" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
