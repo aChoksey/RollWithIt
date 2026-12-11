@@ -9,7 +9,6 @@ public class LevelCompletion : MonoBehaviour
         objectInScene = collision.gameObject;
         if (objectInScene.tag == "Player")
         {
-            print("touched");
             winScreen.SetActive(true);
         }
         
