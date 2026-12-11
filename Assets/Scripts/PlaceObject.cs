@@ -38,17 +38,17 @@ public class PlaceObject : MonoBehaviour
 
     private void SwitchCurrentObject()
     {
-        if (shapeIndex == 0)
+        switch (shapeIndex)
         {
-            currentObject = blockObject;
-        }
-        else if (shapeIndex == 1)
-        {
-            currentObject = trampolineObject;
-        }
-        else if (shapeIndex == 2)
-        {
-            currentObject = rampObject;
+            case 0:
+                currentObject = blockObject;
+                break;
+            case 1:
+                currentObject = trampolineObject;
+                break;
+            case 2:
+                currentObject = rampObject;
+                break;
         }
     }
 
